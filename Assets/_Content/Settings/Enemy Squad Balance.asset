@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1a8d255ffcc4a3abf0000ac30e62d98, type: 3}
+  m_Name: Enemy Squad Balance
+  m_EditorClassIdentifier: 
+  _damageRatio:
+  - LevelDif: -100
+    Ratio: 0.1
+  - LevelDif: -5
+    Ratio: 0.175
+  - LevelDif: -3
+    Ratio: 0.2
+  - LevelDif: -1
+    Ratio: 0.225
+  - LevelDif: 0
+    Ratio: 0.25
+  - LevelDif: 2
+    Ratio: 0.4
+  - LevelDif: 4
+    Ratio: 0.6
+  - LevelDif: 5
+    Ratio: 0.75
+  - LevelDif: 6
+    Ratio: 0.8
+  - LevelDif: 7
+    Ratio: 0.85
+  _mightRatio:
+  - LevelDif: -100
+    Ratio: 0.2
+  - LevelDif: -7
+    Ratio: 0.3
+  - LevelDif: -5
+    Ratio: 0.5
+  - LevelDif: -3
+    Ratio: 0.7
+  - LevelDif: -1
+    Ratio: 1
+  - LevelDif: 2
+    Ratio: 1.4
+  - LevelDif: 3
+    Ratio: 1.5
+  - LevelDif: 4
+    Ratio: 1.6
+  - LevelDif: 5
+    Ratio: 1.7
+  _rewardByLevels:
+  - Level: 1
+    MinMaxReward: {x: 2, y: 3}
+  - Level: 2
+    MinMaxReward: {x: 2, y: 4}
+  - Level: 3
+    MinMaxReward: {x: 3, y: 5}
+  - Level: 4
+    MinMaxReward: {x: 3, y: 6}
+  - Level: 5
+    MinMaxReward: {x: 4, y: 7}
+  - Level: 6
+    MinMaxReward: {x: 5, y: 8}
+  - Level: 7
+    MinMaxReward: {x: 6, y: 9}
+  - Level: 8
+    MinMaxReward: {x: 8, y: 10}
+  - Level: 9
+    MinMaxReward: {x: 9, y: 12}
+  - Level: 10
+    MinMaxReward: {x: 12, y: 15}

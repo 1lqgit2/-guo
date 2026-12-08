@@ -1,0 +1,23 @@
+{
+    "appid": "ttf582833f6bff62fb07",
+    "projectname": "彩色王国",
+    "unity": {
+        "build": {
+            "webgl": "",
+            "native": {
+                "il2cpp": "",
+                "apk": "",
+                "fullApk": ""
+            },
+            "instantGame": ""
+        },
+        "publishType": "AndroidNativeOnly",
+        "starkSdkVersion": "Without StarkSDK",
+        "unityToolsVersion": "",
+        "unityEngineVersion": "2021.3.45f2c1",
+        "arch": ""
+    },
+    "setting": {
+        "urlCheck": true
+    }
+}

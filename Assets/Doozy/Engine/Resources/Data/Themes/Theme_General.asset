@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a151aae416b497c9eaea8aa5ac1c555, type: 3}
+  m_Name: General
+  m_EditorClassIdentifier: 
+  m_themeName: General
+  SerializedGuid: d60783999a73134db67dd471563bb5ef
+  m_activeVariant:
+    m_variantName: Default
+    SerializedGuid: 738d223a16258f4f9181b4c38041e04d
+    Colors:
+    - m_color: {r: 1, g: 1, b: 1, a: 1}
+      SerializedGuid: 403a59ce575d2141b235de02c6b1d5a0
+    - m_color: {r: 1, g: 1, b: 1, a: 1}
+      SerializedGuid: 274a972eaf8de64d9bfe0f2006695310
+    - m_color: {r: 1, g: 1, b: 1, a: 1}
+      SerializedGuid: 35652551cd44934aaf7848e6fcce82d7
+    - m_color: {r: 1, g: 1, b: 1, a: 1}
+      SerializedGuid: 7448cd9dfa8aa04fb4ac79c5f3b01520
+    - m_color: {r: 1, g: 1, b: 1, a: 1}
+      SerializedGuid: b62ac57655072349bd325662596cc7fa
+    - m_color: {r: 1, g: 1, b: 1, a: 1}
+      SerializedGuid: 514fdeff67e1f642a888467f9943a3f7
+    Sprites: []
+    Textures: []
+    Fonts: []
+    FontAssets: []
+  ColorLabels:
+  - m_label: Primary
+    SerializedGuid: 403a59ce575d2141b235de02c6b1d5a0
+  - m_label: Secondary
+    SerializedGuid: 274a972eaf8de64d9bfe0f2006695310
+  - m_label: Accent 1
+    SerializedGuid: 35652551cd44934aaf7848e6fcce82d7
+  - m_label: Accent 2
+    SerializedGuid: 7448cd9dfa8aa04fb4ac79c5f3b01520
+  - m_label: Text
+    SerializedGuid: b62ac57655072349bd325662596cc7fa
+  - m_label: Disabled
+    SerializedGuid: 514fdeff67e1f642a888467f9943a3f7
+  SpriteLabels: []
+  TextureLabels: []
+  FontLabels: []
+  FontAssetLabels: []
+  VariantsNames:
+  - Default
+  Variants:
+  - m_variantName: Default
+    SerializedGuid: 738d223a16258f4f9181b4c38041e04d
+    Colors:
+    - m_color: {r: 1, g: 1, b: 1, a: 1}
+      SerializedGuid: 403a59ce575d2141b235de02c6b1d5a0
+    - m_color: {r: 1, g: 1, b: 1, a: 1}
+      SerializedGuid: 274a972eaf8de64d9bfe0f2006695310
+    - m_color: {r: 1, g: 1, b: 1, a: 1}
+      SerializedGuid: 35652551cd44934aaf7848e6fcce82d7
+    - m_color: {r: 1, g: 1, b: 1, a: 1}
+      SerializedGuid: 7448cd9dfa8aa04fb4ac79c5f3b01520
+    - m_color: {r: 1, g: 1, b: 1, a: 1}
+      SerializedGuid: b62ac57655072349bd325662596cc7fa
+    - m_color: {r: 1, g: 1, b: 1, a: 1}
+      SerializedGuid: 514fdeff67e1f642a888467f9943a3f7
+    Sprites: []
+    Textures: []
+    Fonts: []
+    FontAssets: []
